@@ -1,7 +1,8 @@
 """SCEO.ai Search Brief: web version (Gradio).
 
-Run:  python web_app.py
-Then the app opens in your browser at http://127.0.0.1:7860
+**Live demo:** available on request. The app runs on my computer during the demo, so the
+public link is temporary and protected by a login. To try it yourself at any time, follow
+the Setup steps and run `python web_app.py` with your own OpenAI key.
 
 The flow on the screen:
   1. Choose the product page: paste a web link, paste the page text, or use the saved example.
