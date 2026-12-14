@@ -1,0 +1,21 @@
+# Secrets: never commit the real .env
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Original crawl PDF (contains customer names)
+*.pdf
+
+# Virtual environment
+.venv/
+
+# Gradio cache
+.gradio/
+
+# Private presentation notes (not part of the submission)
+docs/demo_script.md

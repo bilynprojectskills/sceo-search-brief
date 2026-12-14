@@ -1,0 +1,11 @@
+# Customer questions for the AEO check
+# One question per line. Lines starting with # are ignored.
+# (R) = taken from real questions or reviews on the product page.
+Which size should I choose? (R)
+How many hours can I wear it, and how many tampons does it replace? (R)
+Is it suitable for heavy periods or overnight? (R)
+What is it made of, and what does biodegradable polyester mean? (R)
+How do I wash it, and can I wash it at 60 °C?
+How long does delivery take, and what does shipping cost?
+Can I return it if it doesn't fit, and who pays return shipping?
+How long does it last, or how many washes?

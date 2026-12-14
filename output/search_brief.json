@@ -1,0 +1,399 @@
+{
+  "report": {
+    "source_file": "https://buy.thefemalecompany.com/en/products/period-panty-slip-seamless-black",
+    "source_url": "https://buy.thefemalecompany.com/en/products/period-panty-slip-seamless-black",
+    "product": "Extra Strong – Brief – Seamless (Black)",
+    "captured": "14 December 2026, Berlin, English storefront",
+    "raw_words": 2778,
+    "clean_words": 2778,
+    "sections_total": 16,
+    "sections_kept": [
+      "Product overview",
+      "Gallery captions",
+      "Size options and fit note",
+      "Shipping and purchase",
+      "Money-back guarantee [translated from German]",
+      "Description",
+      "Materials",
+      "Certifications",
+      "Care instructions",
+      "Sustainability",
+      "Size guide",
+      "Review summary",
+      "Customer reviews, first page only [translated from German]",
+      "Customer questions and brand answers, first view [translated from German]"
+    ],
+    "sections_skipped": [
+      [
+        "From the community [translated from German]",
+        "photo captions only, no product facts"
+      ],
+      [
+        "Recommended products shown on the page",
+        "describes other products (other prices and absorbency)"
+      ]
+    ],
+    "context_words": 2491,
+    "context_tokens_estimate": 3605,
+    "questions": 8
+  },
+  "usage": {
+    "model": "gpt-4.1",
+    "ai_calls": 1,
+    "input_tokens": 4414,
+    "output_tokens": 3107
+  },
+  "score": {
+    "total": 8,
+    "supported": 3,
+    "partly_supported": 3,
+    "not_supported": 2,
+    "percent": 38,
+    "parts_total": 15,
+    "parts_answered": 9,
+    "parts_percent": 60,
+    "target": 80
+  },
+  "readiness_plan": {
+    "ready_now": false,
+    "plan": [
+      {
+        "number": 1,
+        "question": "Which size should I choose?",
+        "fixes": [
+          "Resolve the conflicting statements (keep one, fix the other)."
+        ]
+      },
+      {
+        "number": 6,
+        "question": "How long does delivery take, and what does shipping cost?",
+        "fixes": [
+          "Add the answer to: \"How long does delivery take?\""
+        ]
+      },
+      {
+        "number": 2,
+        "question": "How many hours can I wear it, and how many tampons does it replace?",
+        "fixes": [
+          "Resolve the conflicting statements (keep one, fix the other).",
+          "Add the answer to: \"How many hours can I wear it?\""
+        ]
+      },
+      {
+        "number": 3,
+        "question": "Is it suitable for heavy periods or overnight?",
+        "fixes": [
+          "Add the answer to: \"Is it suitable for heavy periods?\"",
+          "Add the answer to: \"Is it suitable for overnight?\""
+        ]
+      }
+    ],
+    "fix_count": 6,
+    "percent_after": 88,
+    "parts_percent_after": 87
+  },
+  "quote_check": {
+    "checked": 30,
+    "found": 29,
+    "not_found": [
+      {
+        "where": "facts 7",
+        "quote": "OEKO-TEX® Standard 100: Certified free from harmful substances and produced in an environmentally and socially responsible way.\nHohenstein Certified: Tested and certified by the Hohenstein Institute, Europe's leading textile research and testing institute (FEMTECHMAS-6513-1:2022 – Size 38).",
+        "found": false
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is it made of, and what does biodegradable polyester mean?",
+      "answer": "The main fabric is 88% recycled polyester and 12% elastane. The absorbent core and leak-proof membrane use biodegradable polyester, which is designed to biodegrade under suitable conditions, unlike conventional polyester that can remain in the environment for a long time."
+    },
+    {
+      "question": "How do I wash it, and can I wash it at 60 °C?",
+      "answer": "Rinse the panty by hand with cold water, then machine wash on a gentle cycle at 40°C (104°F) with similar colors, using a mild detergent and no fabric softener. Do not wash at 60°C."
+    },
+    {
+      "question": "Can I return it if it doesn't fit, and who pays return shipping?",
+      "answer": "You can return the product within 60 days if you are not satisfied, but you must pay the return shipping costs yourself unless the product is defective."
+    }
+  ],
+  "warnings": [
+    "facts item 7: a quote was missing or not found in the source, so it was left out."
+  ],
+  "answers": [
+    {
+      "question": "Which size should I choose?",
+      "parts": [
+        {
+          "part": "Which size should I choose?",
+          "answered": true,
+          "evidence_quote": "About the fit: The panty fits rather small so better choose one size larger than usual. For optimal absorbency wash your SEAMLESS before wearing it for the first time. Also note that your panties will widen when wearing them."
+        }
+      ],
+      "contradiction": "\"About the fit: The panty fits rather small so better choose one size larger than usual.\" vs. \"That is why we recommend choosing one size smaller.\"",
+      "answer": "The panty fits rather small, so it is recommended to choose one size larger than usual. Also, note that the panties will widen when wearing them.",
+      "missing_info": "The page should clarify the conflicting sizing advice (whether to size up or down) and provide more specific guidance for in-between sizes.",
+      "improvement_tip": "Add a clear, unified sizing recommendation and a fit FAQ with examples for different body types.",
+      "status": "partly_supported",
+      "evidence_quotes": [
+        "About the fit: The panty fits rather small so better choose one size larger than usual. For optimal absorbency wash your SEAMLESS before wearing it for the first time. Also note that your panties will widen when wearing them."
+      ]
+    },
+    {
+      "question": "How many hours can I wear it, and how many tampons does it replace?",
+      "parts": [
+        {
+          "part": "How many hours can I wear it?",
+          "answered": false,
+          "evidence_quote": ""
+        },
+        {
+          "part": "How many tampons does it replace?",
+          "answered": true,
+          "evidence_quote": "Absorbency: saves approx. 4 tampons per use"
+        }
+      ],
+      "contradiction": "\"Absorbency: saves approx. 4 tampons per use\" vs. \"A Period Panty Extra Strong can replace up to 6 tampons on heavy days.\"",
+      "answer": "This panty saves approximately 4 tampons per use. The exact number of hours you can wear it depends on your flow and individual needs.",
+      "missing_info": "The page should provide an estimated wear time in hours for typical use or a range based on flow.",
+      "improvement_tip": "Add a table or chart showing estimated wear time for different flow levels.",
+      "status": "partly_supported",
+      "evidence_quotes": [
+        "Absorbency: saves approx. 4 tampons per use"
+      ]
+    },
+    {
+      "question": "Is it suitable for heavy periods or overnight?",
+      "parts": [
+        {
+          "part": "Is it suitable for heavy periods?",
+          "answered": false,
+          "evidence_quote": ""
+        },
+        {
+          "part": "Is it suitable for overnight?",
+          "answered": false,
+          "evidence_quote": ""
+        }
+      ],
+      "contradiction": "",
+      "answer": "",
+      "missing_info": "The page should state whether this panty is recommended for heavy periods and/or overnight use.",
+      "improvement_tip": "Add a section specifying suitability for heavy flow and overnight wear, with supporting absorbency data.",
+      "status": "not_supported",
+      "evidence_quotes": []
+    },
+    {
+      "question": "What is it made of, and what does biodegradable polyester mean?",
+      "parts": [
+        {
+          "part": "What is it made of?",
+          "answered": true,
+          "evidence_quote": "Main fabric: 88% polyester (recycled), 12% elastane\nAbsorbent layer:\nAbsorbent core: 100% polyester (biodegradable)\nLeak-proof membrane: 100% polyester (biodegradable), 100% polyurethane (recycled)"
+        },
+        {
+          "part": "What does biodegradable polyester mean?",
+          "answered": true,
+          "evidence_quote": "The difference is that we use biodegradable polyester for the absorbent insert of our Period Panties. It is used in the absorbent material, the absorbent core and the leak-proof membrane, among other places. It was developed so that it can biodegrade under suitable conditions. Conventional polyester, on the other hand, is not biodegradable and can remain in the environment for a very long time."
+        }
+      ],
+      "contradiction": "",
+      "answer": "The main fabric is 88% recycled polyester and 12% elastane. The absorbent core and leak-proof membrane use biodegradable polyester, which is designed to biodegrade under suitable conditions, unlike conventional polyester that can remain in the environment for a long time.",
+      "missing_info": "",
+      "improvement_tip": "Add more detail about what 'suitable conditions' means for biodegradation.",
+      "status": "supported",
+      "evidence_quotes": [
+        "Main fabric: 88% polyester (recycled), 12% elastane\nAbsorbent layer:\nAbsorbent core: 100% polyester (biodegradable)\nLeak-proof membrane: 100% polyester (biodegradable), 100% polyurethane (recycled)",
+        "The difference is that we use biodegradable polyester for the absorbent insert of our Period Panties. It is used in the absorbent material, the absorbent core and the leak-proof membrane, among other places. It was developed so that it can biodegrade under suitable conditions. Conventional polyester, on the other hand, is not biodegradable and can remain in the environment for a very long time."
+      ]
+    },
+    {
+      "question": "How do I wash it, and can I wash it at 60 °C?",
+      "parts": [
+        {
+          "part": "How do I wash it?",
+          "answered": true,
+          "evidence_quote": "Step 1: Wash your period panty before the first use to activate its full absorbency.\nStep 2: Rinse it by hand with cold water – this helps release the blood.\nStep 3: Then simply toss it into your washing machine on a gentle cycle with similar colors.\nStep 4: Wash at 40°C (104°F) and max 800 rpm (ideally in a laundry bag).\nStep 5: Use a mild detergent and avoid fabric softener to protect the fibers and preserve absorbency.\nStep 6: Let it air dry – no tumble dryer needed."
+        },
+        {
+          "part": "Can I wash it at 60 °C?",
+          "answered": true,
+          "evidence_quote": "Step 4: Wash at 40°C (104°F) and max 800 rpm (ideally in a laundry bag)."
+        }
+      ],
+      "contradiction": "",
+      "answer": "Rinse the panty by hand with cold water, then machine wash on a gentle cycle at 40°C (104°F) with similar colors, using a mild detergent and no fabric softener. Do not wash at 60°C.",
+      "missing_info": "",
+      "improvement_tip": "Clarify if occasional 60°C washing is possible or recommended, as some customers expect this.",
+      "status": "supported",
+      "evidence_quotes": [
+        "Step 1: Wash your period panty before the first use to activate its full absorbency.\nStep 2: Rinse it by hand with cold water – this helps release the blood.\nStep 3: Then simply toss it into your washing machine on a gentle cycle with similar colors.\nStep 4: Wash at 40°C (104°F) and max 800 rpm (ideally in a laundry bag).\nStep 5: Use a mild detergent and avoid fabric softener to protect the fibers and preserve absorbency.\nStep 6: Let it air dry – no tumble dryer needed.",
+        "Step 4: Wash at 40°C (104°F) and max 800 rpm (ideally in a laundry bag)."
+      ]
+    },
+    {
+      "question": "How long does delivery take, and what does shipping cost?",
+      "parts": [
+        {
+          "part": "How long does delivery take?",
+          "answered": false,
+          "evidence_quote": ""
+        },
+        {
+          "part": "What does shipping cost?",
+          "answered": true,
+          "evidence_quote": "Free shipping from 65 €"
+        }
+      ],
+      "contradiction": "",
+      "answer": "Shipping is free for orders from 65 €. Delivery time is not specified.",
+      "missing_info": "The page should state the estimated delivery time for orders.",
+      "improvement_tip": "Add a delivery time estimate for standard and express shipping.",
+      "status": "partly_supported",
+      "evidence_quotes": [
+        "Free shipping from 65 €"
+      ]
+    },
+    {
+      "question": "Can I return it if it doesn't fit, and who pays return shipping?",
+      "parts": [
+        {
+          "part": "Can I return it if it doesn't fit?",
+          "answered": true,
+          "evidence_quote": "60-day money-back guarantee\nIf you are not satisfied, you get your money back from us for up to 60 days. Please note the following:\nYou must register the return with us. More info here.\nAll products to be refunded must be sent back to us."
+        },
+        {
+          "part": "Who pays return shipping?",
+          "answered": true,
+          "evidence_quote": "You must pay the return shipping costs yourself. Products with defects are excepted."
+        }
+      ],
+      "contradiction": "",
+      "answer": "You can return the product within 60 days if you are not satisfied, but you must pay the return shipping costs yourself unless the product is defective.",
+      "missing_info": "",
+      "improvement_tip": "Clarify if returns are accepted for opened/used panties and link to the full returns policy.",
+      "status": "supported",
+      "evidence_quotes": [
+        "60-day money-back guarantee\nIf you are not satisfied, you get your money back from us for up to 60 days. Please note the following:\nYou must register the return with us. More info here.\nAll products to be refunded must be sent back to us.",
+        "You must pay the return shipping costs yourself. Products with defects are excepted."
+      ]
+    },
+    {
+      "question": "How long does it last, or how many washes?",
+      "parts": [
+        {
+          "part": "How long does it last?",
+          "answered": false,
+          "evidence_quote": ""
+        },
+        {
+          "part": "How many washes?",
+          "answered": false,
+          "evidence_quote": ""
+        }
+      ],
+      "contradiction": "",
+      "answer": "",
+      "missing_info": "The page should state the expected lifespan of the product or the number of washes it can withstand.",
+      "improvement_tip": "Add tested durability data (e.g., number of washes or years of use) and care tips to maximize lifespan.",
+      "status": "not_supported",
+      "evidence_quotes": []
+    }
+  ],
+  "facts": [
+    {
+      "attribute": "Product name",
+      "value": "Extra Strong – Brief – Seamless (Black)",
+      "evidence_quote": "Title: Extra Strong – Brief – Seamless"
+    },
+    {
+      "attribute": "Price",
+      "value": "39,90 €",
+      "evidence_quote": "Sale price: 39,90 €"
+    },
+    {
+      "attribute": "Absorbency",
+      "value": "saves approx. 4 tampons per use",
+      "evidence_quote": "Absorbency: saves approx. 4 tampons per use"
+    },
+    {
+      "attribute": "Main fabric",
+      "value": "88% polyester (recycled), 12% elastane",
+      "evidence_quote": "Main fabric: 88% polyester (recycled), 12% elastane"
+    },
+    {
+      "attribute": "Absorbent core",
+      "value": "100% polyester (biodegradable)",
+      "evidence_quote": "Absorbent core: 100% polyester (biodegradable)"
+    },
+    {
+      "attribute": "Leak-proof membrane",
+      "value": "100% polyester (biodegradable), 100% polyurethane (recycled)",
+      "evidence_quote": "Leak-proof membrane: 100% polyester (biodegradable), 100% polyurethane (recycled)"
+    },
+    {
+      "attribute": "Care instructions",
+      "value": "Rinse by hand with cold water, machine wash at 40°C (104°F), max 800 rpm, air dry, no fabric softener, no tumble dryer",
+      "evidence_quote": "Step 2: Rinse it by hand with cold water – this helps release the blood.\nStep 3: Then simply toss it into your washing machine on a gentle cycle with similar colors.\nStep 4: Wash at 40°C (104°F) and max 800 rpm (ideally in a laundry bag).\nStep 5: Use a mild detergent and avoid fabric softener to protect the fibers and preserve absorbency.\nStep 6: Let it air dry – no tumble dryer needed."
+    },
+    {
+      "attribute": "Available sizes",
+      "value": "32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56",
+      "evidence_quote": "Sizes: 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56"
+    },
+    {
+      "attribute": "Shipping cost",
+      "value": "Free shipping from 65 €",
+      "evidence_quote": "Free shipping from 65 €"
+    },
+    {
+      "attribute": "Returns policy",
+      "value": "60-day money-back guarantee; customer pays return shipping unless defective",
+      "evidence_quote": "60-day money-back guarantee\nIf you are not satisfied, you get your money back from us for up to 60 days. Please note the following:\nYou must register the return with us. More info here.\nAll products to be refunded must be sent back to us.\nYou must pay the return shipping costs yourself. Products with defects are excepted."
+    },
+    {
+      "attribute": "Vegan & cruelty-free",
+      "value": "Yes",
+      "evidence_quote": "Vegan & cruelty-free"
+    },
+    {
+      "attribute": "Availability",
+      "value": "In stock, shipping tomorrow",
+      "evidence_quote": "Availability: In stock, shipping tomorrow"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Fit advice",
+      "statement_a": "About the fit: The panty fits rather small so better choose one size larger than usual.",
+      "statement_b": "That is why we recommend choosing one size smaller."
+    },
+    {
+      "topic": "Absorbency (tampon equivalent)",
+      "statement_a": "Absorbency: saves approx. 4 tampons per use",
+      "statement_b": "A Period Panty Extra Strong can replace up to 6 tampons on heavy days."
+    }
+  ],
+  "vague_claims": [
+    {
+      "claim": "90% higher absorbency than ever before!",
+      "why_vague": "No comparison point (which previous product/version), no absorbency value or test method.",
+      "suggested_fix": "Specify what the absorbency is compared to (e.g., previous model or industry average) and provide a measured absorbency value."
+    },
+    {
+      "claim": "Lower water consumption: Although the Period Panty needs to be washed, water consumption is minimal compared to making disposable products.",
+      "why_vague": "No numbers or source for water consumption comparison.",
+      "suggested_fix": "Add data or a source comparing water use for this product versus disposables."
+    },
+    {
+      "claim": "Sustainable alternatives, such as period panties, can completely replace disposable products such as tampons and pads.",
+      "why_vague": "No condition or evidence for 'completely replace'; may not apply to all users or flows.",
+      "suggested_fix": "Clarify under what conditions period panties can replace disposables and for whom."
+    },
+    {
+      "claim": "They are washable, made from sustainable materials and reusable.",
+      "why_vague": "No definition or certification for 'sustainable materials'.",
+      "suggested_fix": "Specify which materials are considered sustainable and by what standard."
+    }
+  ]
+}
